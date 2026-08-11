@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { programs, site } from "@/lib/content";
 import { NewsletterForm } from "./forms";
+import { assetPath } from "@/lib/paths";
 
 export function SiteFooter() {
   return (
@@ -14,7 +15,7 @@ export function SiteFooter() {
       <div className="container footer-grid">
         <div className="footer-intro">
           <Link className="brand brand-light" href="/">
-            <span className="brand-mark" aria-hidden="true"><i /><i /><i /></span>
+            <img className="brand-logo" src={assetPath("/foundation-logo.png")} alt="" aria-hidden="true" />
             <span><b>Care & Freedom</b><small>Foundation</small></span>
           </Link>
           <p>{site.shortMission}</p>

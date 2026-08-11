@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { DonationCta, ProgramCard, SectionHeading, PlaceholderNotice } from "@/components/ui";
 import { images, programs, site } from "@/lib/content";
+import { SocialHighlightsSection } from "@/components/SocialHighlightsSection";
 
 export const metadata: Metadata = {
   title: "Restoring Dignity. Creating Opportunity. Bringing Freedom.",
@@ -15,7 +16,7 @@ export default function Home() {
       <div className="hero-overlay" />
       <div className="container hero-content">
         <p className="eyebrow eyebrow-light">Care. Dignity. Hope. Freedom.</p>
-        <h1>Restoring Dignity.<br />Creating Opportunity.<br /><em>Bringing Freedom.</em></h1>
+        <h1><span>Restoring Dignity.</span><span>Creating Opportunity.</span><span>Bringing Freedom.</span></h1>
         <p>{site.shortMission}</p>
         <div className="hero-actions"><Link className="button button-sand" href="/donate">Donate Now</Link><Link className="button button-ghost-light" href="/programs">Explore Our Work</Link><Link className="hero-text-link" href="/volunteer">Become a volunteer <span aria-hidden="true">↗</span></Link></div>
       </div>
@@ -52,6 +53,8 @@ export default function Home() {
     <section className="section impact-preview"><div className="container"><SectionHeading eyebrow="Evidence with integrity" title="Impact should be verified, not invented" copy="This section is ready for approved figures and reports. Until verified data is supplied, the public website will never display fabricated totals." /><div className="impact-grid">{["Families supported","Children in education","Medical beneficiaries","Clean water projects","Women trained","Communities reached"].map(label=><div key={label}><strong>—</strong><p>{label}</p><small>Verified figure pending</small></div>)}</div><PlaceholderNotice>Approved impact figures can be added through the content layer once documentation is available.</PlaceholderNotice><div className="section-link"><Link className="button button-outline" href="/impact">View our impact approach</Link></div></div></section>
 
     <section className="section stories-preview"><div className="container"><SectionHeading eyebrow="Stories of hope" title="Human stories, shared with care" copy="Only approved, consent-based stories will be published. The editorial structure is ready without inventing beneficiary identities or experiences." /><div className="story-empty"><div className="story-empty-mark">“</div><div><h3>Approved stories will live here.</h3><p>Each future story will protect privacy, preserve agency, and explain the work without sensationalism.</p><Link className="text-link" href="/stories">See our storytelling principles →</Link></div></div></div></section>
+
+    <SocialHighlightsSection />
 
     <section className="section involve-preview"><div className="container"><SectionHeading eyebrow="Take part" title="There is more than one way to care" align="center" /><div className="involve-grid">{[["01","Donate","Help fund approved humanitarian programs.","/donate","Make a donation"],["02","Volunteer","Offer your time, skills, and compassion.","/volunteer","Become a volunteer"],["03","Partner","Collaborate as a church, business, or organization.","/partner","Partner with us"]].map(([n,title,copy,href,cta])=><article key={title}><span>{n}</span><h3>{title}</h3><p>{copy}</p><Link href={href}>{cta} →</Link></article>)}</div></div></section>
     <DonationCta title="Your support can change a family’s future" />

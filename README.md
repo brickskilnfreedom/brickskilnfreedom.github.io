@@ -30,6 +30,14 @@ npm run build
 
 Copy `.env.example` to `.env.local` and connect approved email, newsletter, anti-spam, analytics, and payment providers before enabling production submissions. Never commit secrets.
 
+## GitHub Pages
+
+The repository includes a dedicated static export and GitHub Actions deployment for:
+
+`https://basharatleogill.github.io/careandfreedom/`
+
+Every push to `main` runs the Pages build and deploys the `out` artifact. The GitHub repository Pages source must be set to **GitHub Actions**.
+
 ## Content checklist
 
 - Official phone, email, address, office hours, and social links

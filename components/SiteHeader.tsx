@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { programs } from "@/lib/content";
+import { assetPath } from "@/lib/paths";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -19,7 +20,7 @@ export function SiteHeader() {
       <header className="site-header">
         <div className="container nav-shell">
           <Link className="brand" href="/" aria-label="Care and Freedom Foundation home">
-            <span className="brand-mark" aria-hidden="true"><i /><i /><i /></span>
+            <img className="brand-logo" src={assetPath("/foundation-logo.png")} alt="" aria-hidden="true" />
             <span><b>Care & Freedom</b><small>Foundation</small></span>
           </Link>
           <nav className="desktop-nav" aria-label="Primary navigation">
