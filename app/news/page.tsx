@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import { PageHero, SectionHeading } from "@/components/ui";
+export const metadata: Metadata={title:"News & Updates",description:"A prepared editorial home for approved Care & Freedom Foundation news and program updates."};
+export default function NewsPage(){return <><PageHero eyebrow="News & updates" title="Follow the work as verified updates become available." copy="This publishing area is ready for approved program notes, reports, announcements, and field updates."/><section className="section"><div className="container"><SectionHeading eyebrow="Editorial archive" title="No updates have been published yet"/><div className="empty-state"><div className="empty-state-mark">＋</div><h2>The first approved update will appear here.</h2><p>Future entries support title, category, date, author label, featured media, article content, search metadata, and social sharing.</p></div></div></section></>}

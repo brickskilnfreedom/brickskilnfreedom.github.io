@@ -1,0 +1,6 @@
+import type { Metadata } from "next";
+import { PartnershipForm } from "@/components/forms";
+import { PageHero, SectionHeading } from "@/components/ui";
+
+export const metadata: Metadata = { title: "Partner With Us", description: "Explore responsible church, corporate, NGO, medical, and education partnerships with Care & Freedom Foundation." };
+export default function PartnerPage(){return <><PageHero eyebrow="Partnerships" title="Build something meaningful together." copy="Churches, businesses, NGOs, medical organizations, schools, and community groups can help extend responsible care and opportunity."/><section className="band"><div className="container band-grid">{[["Churches","Compassionate giving, community engagement, and prayerful service."],["Organizations","Program funding, technical expertise, equipment, and responsible collaboration."],["Institutions","Medical, education, training, and research partnerships shaped around verified need."]].map(([t,c])=><article className="info-card" key={t}><h3>{t}</h3><p>{c}</p></article>)}</div></section><section className="section"><div className="container form-layout"><SectionHeading eyebrow="Start a conversation" title="Tell us what partnership could look like" copy="No partner logos or affiliations are displayed until a relationship is formally approved."/><PartnershipForm/></div></section></>}
