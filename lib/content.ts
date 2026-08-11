@@ -1,3 +1,10 @@
+import { assetPath } from "@/lib/paths";
+
+export type ProgramPhoto = {
+  src: string;
+  alt: string;
+};
+
 export type Program = {
   slug: string;
   title: string;
@@ -6,6 +13,7 @@ export type Program = {
   summary: string;
   image: string;
   imageAlt: string;
+  gallery?: ProgramPhoto[];
   challenge: string;
   response: string[];
   supports: string;
@@ -37,6 +45,53 @@ export const images = {
   hands: "https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1400&q=82",
 };
 
+const programPhoto = (folder: string, filename: string, alt: string): ProgramPhoto => ({
+  src: assetPath(`/images/${folder}/${encodeURIComponent(filename)}`),
+  alt,
+});
+
+const brickKilnPrimary = programPhoto(
+  "brick-kiln-workers",
+  "brick-kiln-workers-07.jpeg",
+  "A child shaping clay bricks at a brick kiln",
+);
+
+const brickKilnGallery = [
+  programPhoto("brick-kiln-workers", "brick-kiln-workers-05.jpeg", "A child moving clay at a brick kiln worksite"),
+  programPhoto("brick-kiln-workers", "brick-kiln-workers-04.jpeg", "A community visit among rows of drying bricks"),
+  programPhoto("brick-kiln-workers", "brick-kiln-workers-03.jpeg", "A conversation with a family beside stacked bricks"),
+  programPhoto("brick-kiln-workers", "brick-kiln-workers-06.jpeg", "A child beside a water channel at a brick kiln worksite"),
+  programPhoto("brick-kiln-workers", "brick-kiln-workers-02.jpeg", "Children sharing food in a brick kiln community"),
+  programPhoto("brick-kiln-workers", "brick-kiln-workers-14.jpeg", "Children and community members gathered near a brick kiln"),
+];
+
+const widowsPrimary = programPhoto(
+  "widows-orphans",
+  "widows-orphans-01.jpeg",
+  "A community support visit beside a family home",
+);
+
+const widowsGallery = [
+  programPhoto("widows-orphans", "widows-orphans-02.jpeg", "A community support visit with a woman outside her home"),
+];
+
+const educationPrimary = programPhoto(
+  "education",
+  "education-01.jpeg",
+  "Children and community members gathered outdoors near a brick kiln community",
+);
+
+const medicalPrimary = programPhoto(
+  "medical-assistance",
+  "medical-assistance-01.jpeg",
+  "A community health awareness meeting",
+);
+
+const medicalGallery = [
+  programPhoto("medical-assistance", "medical-assistance-02.jpeg", "Families listening during a community health session"),
+  programPhoto("medical-assistance", "medical-assistance-05.jpeg", "A health awareness session held in a local community"),
+];
+
 export const programs: Program[] = [
   {
     slug: "brick-kiln-workers",
@@ -45,8 +100,9 @@ export const programs: Program[] = [
     headline: "Freedom begins with opportunity",
     summary:
       "Supporting workers and families affected by poverty, debt, exploitation, and bonded labour through practical care, education, health support, skills, and responsible pathways toward independence.",
-    image: images.community,
-    imageAlt: "Community members standing together outdoors",
+    image: brickKilnPrimary.src,
+    imageAlt: brickKilnPrimary.alt,
+    gallery: brickKilnGallery,
     challenge:
       "Generational debt, dangerous working conditions, limited schooling, healthcare barriers, and few alternative livelihoods can reinforce vulnerability around brick kilns. We describe these realities carefully and never make legal claims about individual cases without documentation.",
     response: ["Family and emergency support", "Children’s education", "Healthcare access", "Skills and livelihood pathways", "Responsible referrals and advocacy"],
@@ -60,8 +116,9 @@ export const programs: Program[] = [
     headline: "Care, stability, and hope",
     summary:
       "Compassionate assistance designed to help vulnerable widows and orphaned children find stability today and build stronger possibilities for tomorrow.",
-    image: images.family,
-    imageAlt: "A family sharing a warm moment together",
+    image: widowsPrimary.src,
+    imageAlt: widowsPrimary.alt,
+    gallery: widowsGallery,
     challenge:
       "Loss of income, caregiving responsibilities, education costs, health needs, and social isolation can place families under sustained pressure.",
     response: ["Family assistance", "Food and essential support", "Children’s education", "Medical support", "Sewing and livelihood opportunities"],
@@ -75,8 +132,9 @@ export const programs: Program[] = [
     headline: "Education creates freedom",
     summary:
       "Helping disadvantaged children participate in education with support for school costs, learning materials, uniforms, and other verified needs.",
-    image: images.education,
-    imageAlt: "Children learning together in a classroom",
+    image: educationPrimary.src,
+    imageAlt: educationPrimary.alt,
+    gallery: [],
     challenge:
       "Poverty can force families to choose between immediate household needs and a child’s education, increasing the risk of interrupted learning and limited future options.",
     response: ["School enrollment support", "Fees and scholarships", "Books and stationery", "Uniforms and supplies", "Support for girls, orphans, and brick kiln children"],
@@ -120,8 +178,9 @@ export const programs: Program[] = [
     headline: "Compassionate healthcare for those in need",
     summary:
       "Medical camps and case-based assistance intended to make essential consultations, medicines, diagnostics, and treatment more reachable.",
-    image: images.medical,
-    imageAlt: "A medical professional listening attentively to a patient",
+    image: medicalPrimary.src,
+    imageAlt: medicalPrimary.alt,
+    gallery: medicalGallery,
     challenge:
       "For families already managing poverty, the cost of a consultation, medicine, testing, or hospital care may place essential treatment out of reach.",
     response: ["Free medical camps", "Doctor consultations", "Health screenings", "Medicines and diagnostics", "Treatment or hospital assistance where possible"],
