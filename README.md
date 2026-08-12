@@ -1,17 +1,19 @@
 # Care & Freedom Foundation website
 
-A responsive, accessibility-conscious humanitarian nonprofit website built with React, TypeScript, Tailwind CSS, and the vinext runtime for OpenAI Sites.
+A responsive, accessibility-conscious humanitarian nonprofit website built with Next.js, React, TypeScript, and the vinext runtime.
 
 ## Design system
 
-- Deep forest, warm ivory, sand, sage, and charcoal tokens live in `app/globals.css`.
-- Editorial system-serif display type pairs with a readable system sans-serif body.
-- Shared navigation, footer, forms, program cards, page heroes, calls to action, and content notices keep every route consistent.
-- Photography is development imagery and must be replaced with approved, consent-cleared foundation media before launch.
+- Deep foundation blue, warm white, gold, pale blue, and charcoal tokens live in `app/globals.css`.
+- A system sans-serif type stack keeps the site fast, readable, and consistent across devices.
+- Shared navigation, footer, program cards, page heroes, calls to action, notices, spacing, and motion keep every route in one visual language.
+- Local program photography is stored under `public/images/<program-name>/`; image paths and accessible descriptions are curated in `lib/content.ts`.
 
 ## Content integrity
 
-Foundation statistics, people, stories, legal details, addresses, partners, project locations, and financial claims are never invented. Missing facts are explicit placeholders or `null` values. CMS-ready contracts are in `lib/cms-schema.ts`.
+Foundation statistics, people, stories, legal details, addresses, partners, project locations, registration claims, and financial claims are never invented. Unverified institutional information is omitted or marked as not yet published. CMS-ready content contracts are in `lib/cms-schema.ts` and `lib/social-content.ts`.
+
+Public contact, newsletter, volunteer, and partnership forms remain disabled until approved delivery, privacy, spam-protection, and safeguarding processes exist. Online donations link only to the official GoFundMe fundraiser.
 
 ## Local development
 
@@ -22,39 +24,45 @@ npm install
 npm run dev
 ```
 
-## Production build
+## Validation
 
 ```bash
+npm run lint
 npm run build
 ```
 
-Copy `.env.example` to `.env.local` and connect approved email, newsletter, anti-spam, analytics, and payment providers before enabling production submissions. Never commit secrets.
+The GitHub Actions workflow runs `npm run build:pages` with the required Pages base path and public URL. To reproduce that exact export locally in PowerShell:
+
+```powershell
+$env:GITHUB_PAGES='true'
+$env:NEXT_PUBLIC_BASE_PATH='/careandfreedom'
+$env:NEXT_PUBLIC_SITE_URL='https://basharatleogill.github.io/careandfreedom'
+npm run build:pages
+```
+
+Never commit secrets. If data-collecting services are added later, update the privacy policy, security controls, consent flow, and environment configuration before deployment.
 
 ## GitHub Pages
 
-The repository includes a dedicated static export and GitHub Actions deployment for:
+The repository includes a static export and GitHub Actions deployment for:
 
 `https://basharatleogill.github.io/careandfreedom/`
 
 Every push to `main` runs the Pages build and deploys the `out` artifact. The GitHub repository Pages source must be set to **GitHub Actions**.
 
-## Content checklist
+## Verified information still needed
 
-- Official phone, email, address, office hours, and social links
-- Registration, governance records, and approved leadership profiles
-- Verified impact figures with definitions, periods, and evidence references
-- Consent-cleared stories and program photography
-- Approved bank details, currencies, gateway, refund terms, and receipts
-- Financial, annual, safeguarding, and complaints policies
-- Final privacy and legal review for operating jurisdictions
+- Official phone, email, address, office hours, and social accounts
+- Registration and governance records, plus approved leadership profiles
+- Verified impact figures with definitions, reporting periods, and evidence references
+- Consent and safeguarding records for public stories and program photography
+- Financial, annual, safeguarding, complaints, and accessibility policies
+- Jurisdiction-specific legal review of privacy, terms, and donation language
 
-## Launch checklist
+## Production operations checklist
 
-- Replace bracketed placeholders and development photography
-- Connect CMS, forms, email, newsletter, payment gateway, and spam protection
-- Set `NEXT_PUBLIC_SITE_URL` to the approved canonical domain
-- Confirm security headers against final providers
-- Test keyboard navigation, 320–430px layouts, browsers, forms, and payment flows
-- Review sitemap, robots policy, metadata, social card, consent records, and structured data
-- Complete privacy, donation, safeguarding, accessibility, and financial review
-- Configure backups, monitoring, and privacy-friendly analytics
+- Set `NEXT_PUBLIC_SITE_URL` to the approved canonical public URL
+- Keep the GoFundMe URL and all public links under change review
+- Test keyboard navigation, 320–430 px layouts, modern browsers, and external-link behavior
+- Review sitemap, robots policy, metadata, social card, image permissions, and content accuracy before each release
+- Add privacy-friendly analytics, uptime monitoring, incident handling, and backups only with approved ownership and documentation

@@ -23,14 +23,9 @@ export type Program = {
 export const site = {
   name: "Care & Freedom Foundation",
   tagline: "Restoring Dignity. Creating Opportunity. Bringing Freedom.",
+  donationUrl: "https://gofund.me/7a47f985d",
   shortMission:
     "We work alongside vulnerable families and underserved communities through education, healthcare, clean water, practical care, livelihood opportunities, and responsible pathways away from exploitation.",
-  placeholders: {
-    phone: "[Official Phone Number]",
-    email: "[Official Email Address]",
-    address: "[Office Address]",
-    registration: "[Foundation Registration Number]",
-  },
 };
 
 export const images = {
@@ -228,10 +223,11 @@ export const values = [
 ];
 
 export const galleryItems = [
-  [images.community, "Community outreach", "Brick Kiln Outreach"],
-  [images.education, "Children learning in a classroom", "Education"],
-  [images.medical, "A medical consultation", "Medical Camps"],
-  [images.water, "A child accessing clean water", "Clean Water"],
-  [images.women, "Textile and sewing skills practice", "Women Empowerment"],
-  [images.relief, "Volunteers preparing essential supplies", "Community Support"],
+  [brickKilnPrimary.src, brickKilnPrimary.alt, "Brick Kiln Outreach"],
+  [brickKilnGallery[0].src, brickKilnGallery[0].alt, "Brick Kiln Outreach"],
+  [brickKilnGallery[1].src, brickKilnGallery[1].alt, "Brick Kiln Outreach"],
+  [widowsPrimary.src, widowsPrimary.alt, "Widows & Orphans"],
+  [educationPrimary.src, educationPrimary.alt, "Education"],
+  [medicalPrimary.src, medicalPrimary.alt, "Medical Assistance"],
+  [medicalGallery[0].src, medicalGallery[0].alt, "Medical Assistance"],
 ] as const;

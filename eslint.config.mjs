@@ -35,6 +35,11 @@ const eslintConfig = defineConfig([
         version: "detect",
       },
     },
+    rules: {
+      // The site targets both vinext and a fully static GitHub Pages export.
+      // Images are pre-sized in CSS and intentionally rendered without Next's runtime optimizer.
+      "@next/next/no-img-element": "off",
+    },
   },
 ]);
 

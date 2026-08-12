@@ -1,4 +1,22 @@
 import type { Metadata } from "next";
 import { PageHero, PlaceholderNotice } from "@/components/ui";
-export const metadata: Metadata={title:"Donation Policy",description:"Donation designation, processing, receipts, and transparency framework for Care & Freedom Foundation."};
-export default function DonationPolicyPage(){return <><PageHero eyebrow="Giving policy" title="Donation policy" copy="A transparent framework for responsible giving, prepared for final financial and legal approval."/><section className="section"><article className="legal-copy container"><PlaceholderNotice>Currency, refund windows, tax treatment, gateway details, and jurisdiction-specific language require official confirmation.</PlaceholderNotice><h2>Use of donations</h2><p>Donations are intended to support approved humanitarian programs and responsible operational needs. Exact allocation percentages will not be stated unless supported by audited figures.</p><h2>Designated gifts</h2><p>Where a donor selects a program, the foundation intends to honor that preference. If a program is fully funded, unavailable, or circumstances materially change, the final policy should explain how funds may be redirected responsibly.</p><h2>Payments and security</h2><p>Online payments will be handled by an approved secure provider. The public website should never expose private keys or collect raw payment credentials outside the provider’s protected process.</p><h2>Receipts and records</h2><p>Donation receipts, transaction references, and applicable tax information will be configured once the foundation confirms its legal status and payment systems.</p><h2>Refunds and errors</h2><p>[Approved Refund and Donation Error Procedure]</p><h2>Anonymous giving and privacy</h2><p>Donors may request public anonymity. Financial and legal records may still require the foundation and its approved providers to retain certain information.</p><h2>Questions</h2><p>[Official Donation Contact] · [Effective Date]</p></article></section></>}
+
+export const metadata: Metadata = {
+  title: "Donation Policy",
+  description: "Donation processing and transparency information for Care & Freedom Foundation’s official GoFundMe fundraiser.",
+};
+
+export default function DonationPolicyPage() {
+  return <>
+    <PageHero eyebrow="Giving policy" title="Donation policy" copy="Clear information about giving through the foundation’s official GoFundMe fundraiser." />
+    <section className="section"><article className="legal-copy container">
+      <PlaceholderNotice>Tax treatment and jurisdiction-specific language require official legal confirmation.</PlaceholderNotice>
+      <h2>Official donation channel</h2><p>Care & Freedom Foundation accepts online donations only through its official GoFundMe fundraiser at gofund.me/7a47f985d. This website does not directly collect card numbers, bank details, or other payment credentials.</p>
+      <h2>Use of donations</h2><p>Donations are intended to support approved humanitarian programs and responsible operational needs. Exact allocation percentages will not be stated unless supported by audited figures.</p>
+      <h2>Payments and security</h2><p>Payment processing, platform security, donor receipts, and transaction records are handled by GoFundMe under its applicable terms and policies.</p>
+      <h2>Refunds and errors</h2><p>Refund or payment-error requests should follow GoFundMe’s applicable process. The foundation may assist with legitimate questions through its official contact channels once published.</p>
+      <h2>Anonymous giving and privacy</h2><p>Donor visibility and anonymity options are managed through GoFundMe. Financial, legal, and platform requirements may still require certain information to be retained.</p>
+      <h2>Policy date</h2><p>Last updated: 12 August 2026.</p>
+    </article></section>
+  </>;
+}

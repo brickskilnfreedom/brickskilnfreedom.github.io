@@ -14,6 +14,9 @@ test("server-renders the foundation homepage", async () => {
   const html = await response.text();
   assert.match(html, /Restoring Dignity/);
   assert.match(html, /Care &amp; Freedom Foundation/);
+  assert.match(html, /https:\/\/gofund\.me\/7a47f985d/);
+  assert.doesNotMatch(html, /<form\b/);
+  assert.doesNotMatch(html, /Verified figure pending|Official Email Address|Official Phone Number/);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/);
 });
 
@@ -22,5 +25,6 @@ test("server-renders a program page", async () => {
   assert.equal(response.status, 200);
   const html = await response.text();
   assert.match(html, /Clean water/);
-  assert.match(html, /Verified figure pending/);
+  assert.match(html, /How this program will be reported/);
+  assert.doesNotMatch(html, /Verified figure pending/);
 });
