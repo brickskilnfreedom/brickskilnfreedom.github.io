@@ -22,6 +22,7 @@
 .DS_Store
 *.pem
 *.tsbuildinfo
+*-portable-*.zip
 
 # debug
 npm-debug.log*

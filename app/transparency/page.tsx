@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero, PlaceholderNotice, SectionHeading } from "@/components/ui";
 
-export const metadata: Metadata = { title: "Trust & Transparency", description: "Governance, registration, reporting, safeguarding, and donation transparency for Care & Freedom Foundation." };
+export const metadata: Metadata = { title: "Trust & Transparency", description: "Governance, registration, reporting, safeguarding, and donation transparency for Bricks Kiln Freedom Ministry." };
 const records=[
   {title:"Legal registration",status:"Not yet published",copy:"An official registration record is required before legal status or a registration number is stated."},
   {title:"Board & leadership",status:"Not yet published",copy:"Approved governance roles and leadership profiles have not been supplied for publication."},

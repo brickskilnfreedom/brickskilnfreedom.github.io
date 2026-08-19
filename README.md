@@ -1,4 +1,4 @@
-# Care & Freedom Foundation website
+# Bricks Kiln Freedom Ministry website
 
 A responsive, accessibility-conscious humanitarian nonprofit website built with Next.js, React, TypeScript, and the vinext runtime.
 
@@ -7,11 +7,11 @@ A responsive, accessibility-conscious humanitarian nonprofit website built with 
 - Deep foundation blue, warm white, gold, pale blue, and charcoal tokens live in `app/globals.css`.
 - A system sans-serif type stack keeps the site fast, readable, and consistent across devices.
 - Shared navigation, footer, program cards, page heroes, calls to action, notices, spacing, and motion keep every route in one visual language.
-- Local program photography is stored under `public/images/<program-name>/`; image paths and accessible descriptions are curated in `lib/content.ts`.
+- Only locally supplied real program photography is used across the public website. It is stored under `public/images/<program-name>/`; image paths and accurate accessible descriptions are curated in `lib/content.ts`.
 
 ## Content integrity
 
-Foundation statistics, people, stories, legal details, addresses, partners, project locations, registration claims, and financial claims are never invented. Unverified institutional information is omitted or marked as not yet published. CMS-ready content contracts are in `lib/cms-schema.ts` and `lib/social-content.ts`.
+Ministry statistics, people, stories, legal details, addresses, partners, project locations, registration claims, and financial claims are never invented. Unverified institutional information is omitted or marked as not yet published. CMS-ready content contracts are in `lib/cms-schema.ts` and `lib/social-content.ts`.
 
 Public contact, newsletter, volunteer, and partnership forms remain disabled until approved delivery, privacy, spam-protection, and safeguarding processes exist. Online donations link only to the official GoFundMe fundraiser.
 
@@ -35,8 +35,8 @@ The GitHub Actions workflow runs `npm run build:pages` with the required Pages b
 
 ```powershell
 $env:GITHUB_PAGES='true'
-$env:NEXT_PUBLIC_BASE_PATH='/careandfreedom'
-$env:NEXT_PUBLIC_SITE_URL='https://basharatleogill.github.io/careandfreedom'
+$env:NEXT_PUBLIC_BASE_PATH=''
+$env:NEXT_PUBLIC_SITE_URL='https://brickskilnfreedom.github.io'
 npm run build:pages
 ```
 
@@ -46,7 +46,7 @@ Never commit secrets. If data-collecting services are added later, update the pr
 
 The repository includes a static export and GitHub Actions deployment for:
 
-`https://basharatleogill.github.io/careandfreedom/`
+`https://brickskilnfreedom.github.io/`
 
 Every push to `main` runs the Pages build and deploys the `out` artifact. The GitHub repository Pages source must be set to **GitHub Actions**.
 

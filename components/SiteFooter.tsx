@@ -9,7 +9,7 @@ export function SiteFooter() {
         <div className="footer-intro">
           <Link className="brand brand-light" href="/">
             <img className="brand-logo" src={assetPath("/foundation-logo.png")} alt="" aria-hidden="true" />
-            <span><b>Care & Freedom</b><small>Foundation</small></span>
+            <span><b>Bricks Kiln Freedom</b><small>Ministry</small></span>
           </Link>
           <p>{site.shortMission}</p>
           <p className="footer-motto">Serving vulnerable communities with dignity, compassion, and hope.</p>
@@ -18,7 +18,7 @@ export function SiteFooter() {
         <div><h3>Programs</h3>{programs.slice(0, 6).map(p => <Link key={p.slug} href={`/programs/${p.slug}`}>{p.title}</Link>)}</div>
         <div><h3>Take part</h3><a href={site.donationUrl} target="_blank" rel="noopener noreferrer">Donate on GoFundMe</a><Link href="/volunteer">Volunteer</Link><Link href="/partner">Partner with us</Link><Link href="/contact">Contact status</Link></div>
       </div>
-      <div className="container footer-bottom"><p>© {new Date().getFullYear()} Care & Freedom Foundation. All rights reserved.</p><div><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link><Link href="/donation-policy">Donation Policy</Link></div></div>
+      <div className="container footer-bottom"><p>© {new Date().getFullYear()} Bricks Kiln Freedom Ministry. All rights reserved.</p><div><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link><Link href="/donation-policy">Donation Policy</Link></div></div>
     </footer>
   );
 }

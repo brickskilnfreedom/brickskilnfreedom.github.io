@@ -21,7 +21,7 @@ export type Program = {
 };
 
 export const site = {
-  name: "Care & Freedom Foundation",
+  name: "Bricks Kiln Freedom Ministry",
   tagline: "Restoring Dignity. Creating Opportunity. Bringing Freedom.",
   donationUrl: "https://gofund.me/7a47f985d",
   shortMission:
@@ -29,15 +29,15 @@ export const site = {
 };
 
 export const images = {
-  hero: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1800&q=84",
-  community: "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=1400&q=82",
-  education: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1400&q=82",
-  women: "https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?auto=format&fit=crop&w=1400&q=82",
-  water: "https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=1400&q=82",
-  medical: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1400&q=82",
-  family: "https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=1400&q=82",
-  relief: "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1400&q=82",
-  hands: "https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1400&q=82",
+  hero: assetPath("/images/brick-kiln-workers/brick-kiln-workers-14.jpeg"),
+  community: assetPath("/images/brick-kiln-workers/brick-kiln-workers-04.jpeg"),
+  education: assetPath("/images/education/education-01.jpeg"),
+  women: assetPath("/images/widows-orphans/widows-orphans-02.jpeg"),
+  water: assetPath("/images/brick-kiln-workers/brick-kiln-workers-06.jpeg"),
+  medical: assetPath("/images/medical-assistance/medical-assistance-01.jpeg"),
+  family: assetPath("/images/widows-orphans/widows-orphans-01.jpeg"),
+  relief: assetPath("/images/brick-kiln-workers/brick-kiln-workers-02.jpeg"),
+  hands: assetPath("/images/widows-orphans/widows-orphans-01.jpeg"),
 };
 
 const programPhoto = (folder: string, filename: string, alt: string): ProgramPhoto => ({
@@ -144,7 +144,7 @@ export const programs: Program[] = [
     summary:
       "Sewing, tailoring, vocational learning, and basic enterprise skills intended to help women and girls create safer, more independent livelihoods.",
     image: images.women,
-    imageAlt: "A woman working carefully with textiles",
+    imageAlt: "A community support visit with a woman outside her home",
     challenge:
       "Women facing limited access to training, equipment, and fair income opportunities may remain economically dependent despite strong ability and ambition.",
     response: ["Sewing and tailoring", "Embroidery and clothing repair", "Basic entrepreneurship", "Financial literacy", "Equipment support when resources allow"],
@@ -159,7 +159,7 @@ export const programs: Program[] = [
     summary:
       "Safer water access can protect health, strengthen education, and reduce daily strain for underserved families and communities.",
     image: images.water,
-    imageAlt: "A child holding clean water in cupped hands",
+    imageAlt: "A child beside a water channel at a brick kiln worksite",
     challenge:
       "Unsafe or unreliable drinking water affects health, school attendance, productivity, and household wellbeing.",
     response: ["Hand pumps", "Filtration solutions", "Community water points", "School water access", "Hygiene awareness"],
@@ -190,7 +190,7 @@ export const programs: Program[] = [
     summary:
       "Responsible, essentials-focused assistance for deserving families facing financial pressure around marriage celebrations.",
     image: images.hands,
-    imageAlt: "Hands joined in a supportive community gesture",
+    imageAlt: "A community support visit beside a family home",
     challenge:
       "Essential clothing, basic household needs, and necessary celebration costs can create significant financial strain for disadvantaged families.",
     response: ["Essential clothing", "Basic household items", "Necessary event expenses", "Financial assistance based on verified need"],
@@ -205,7 +205,7 @@ export const programs: Program[] = [
     summary:
       "Food, medicine, household essentials, and time-sensitive humanitarian support during emergencies and family crises.",
     image: images.relief,
-    imageAlt: "Volunteers preparing essential supplies for community distribution",
+    imageAlt: "Children sharing food in a brick kiln community",
     challenge:
       "Sudden illness, displacement, severe weather, income loss, or family crisis can quickly overwhelm households with few financial reserves.",
     response: ["Food and essentials", "Medicine", "Household assistance", "Crisis referrals", "Support based on assessed need and capacity"],

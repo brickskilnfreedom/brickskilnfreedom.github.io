@@ -76,7 +76,7 @@ function SocialHighlightsContent({ items }: { items: SocialFeedItem[] }) {
   const accounts = socialAccounts.filter(account => account.verified && account.url);
   return <section className="section social-highlights-section" aria-labelledby="social-highlights-title">
     <div className="container">
-      <div className="section-heading align-center social-heading"><p className="eyebrow">Follow our journey</p><h2 id="social-highlights-title">Social Media Highlights</h2><p className="section-copy">Approved updates from verified Care & Freedom Foundation accounts.</p></div>
+      <div className="section-heading align-center social-heading"><p className="eyebrow">Follow our journey</p><h2 id="social-highlights-title">Social Media Highlights</h2><p className="section-copy">Approved updates from verified Bricks Kiln Freedom Ministry accounts.</p></div>
       <div className="social-feed-frame">
         <button className="social-control social-control-previous" type="button" onClick={() => move(-1)} disabled={!canPrevious} aria-label="Show previous social posts">←</button>
         <div className="social-feed-track" ref={trackRef} role="region" aria-label="Social media highlights" aria-live="polite">

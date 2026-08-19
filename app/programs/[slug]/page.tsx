@@ -11,7 +11,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const program = programs.find((item) => item.slug === slug);
   if (!program) return {};
-  return { title: program.title, description: program.summary };
+  const metadataBase = new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000");
+  const imageUrl = new URL(program.image, `${metadataBase.origin}/`).toString();
+  return {
+    title: program.title,
+    description: program.summary,
+    openGraph: { title: program.title, description: program.summary, images: [{ url: imageUrl, alt: program.imageAlt }] },
+    twitter: { card: "summary_large_image", title: program.title, description: program.summary, images: [imageUrl] },
+  };
 }
 
 export default async function ProgramPage({ params }: { params: Promise<{ slug: string }> }) {

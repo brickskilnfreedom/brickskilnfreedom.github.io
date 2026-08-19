@@ -25,7 +25,7 @@ export function SiteHeader() {
     <div className="announcement"><div className="container announcement-inner"><p>Support education, healthcare, clean water, and pathways toward freedom.</p><a href={site.donationUrl} target="_blank" rel="noopener noreferrer">Donate now <span aria-hidden="true">→</span></a></div></div>
     <header className="site-header">
       <div className="container nav-shell">
-        <Link className="brand" href="/" aria-label="Care and Freedom Foundation home"><img className="brand-logo" src={assetPath("/foundation-logo.png")} alt="" aria-hidden="true" /><span><b>Care & Freedom</b><small>Foundation</small></span></Link>
+        <Link className="brand" href="/" aria-label="Bricks Kiln Freedom Ministry home"><img className="brand-logo" src={assetPath("/foundation-logo.png")} alt="" aria-hidden="true" /><span><b>Bricks Kiln Freedom</b><small>Ministry</small></span></Link>
         <nav className="desktop-nav" aria-label="Primary navigation">
           <Link href="/about" aria-current={current("/about") ? "page" : undefined}>About</Link>
           <div className="nav-dropdown">

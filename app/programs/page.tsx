@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { DonationCta, PageHero, ProgramCard, SectionHeading } from "@/components/ui";
 import { programs } from "@/lib/content";
 
-export const metadata: Metadata = { title: "Our Programs", description: "Explore Care & Freedom Foundation programs across freedom, education, healthcare, clean water, livelihoods, and humanitarian support." };
+export const metadata: Metadata = { title: "Our Programs", description: "Explore Bricks Kiln Freedom Ministry programs across freedom, education, healthcare, clean water, livelihoods, and humanitarian support." };
 
 export default function ProgramsPage() {
   return <><PageHero eyebrow="What we do" title="Practical care. Sustainable pathways." copy="Our program framework responds to immediate hardship while creating room for education, health, skills, livelihood, and greater independence." />

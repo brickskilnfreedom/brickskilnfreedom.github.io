@@ -9,13 +9,13 @@ export const viewport: Viewport = { themeColor: "#063477", colorScheme: "light" 
 
 export function generateMetadata(): Metadata {
   const metadataBase = new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000");
-  const socialImage = new URL(assetPath("/og.png"), `${metadataBase.origin}/`).toString();
+  const socialImage = new URL(assetPath("/images/brick-kiln-workers/brick-kiln-workers-14.jpeg"), `${metadataBase.origin}/`).toString();
 
   return {
     metadataBase,
-    applicationName: "Care & Freedom Foundation",
+    applicationName: "Bricks Kiln Freedom Ministry",
     category: "nonprofit",
-    title: { default: "Care & Freedom Foundation", template: "%s | Care & Freedom Foundation" },
+    title: { default: "Bricks Kiln Freedom Ministry", template: "%s | Bricks Kiln Freedom Ministry" },
     description: "Restoring dignity and creating opportunity through education, healthcare, clean water, livelihoods, and compassionate humanitarian support.",
     robots: { index: true, follow: true },
     icons: {
@@ -25,20 +25,18 @@ export function generateMetadata(): Metadata {
     },
     openGraph: {
       type: "website",
-      siteName: "Care & Freedom Foundation",
+      siteName: "Bricks Kiln Freedom Ministry",
       url: metadataBase,
-      title: "Care & Freedom Foundation",
+      title: "Bricks Kiln Freedom Ministry",
       description: "Restoring Dignity. Creating Opportunity. Bringing Freedom.",
       images: [{
         url: socialImage,
-        width: 1200,
-        height: 630,
-        alt: "Care & Freedom Foundation — Restoring Dignity. Creating Opportunity. Bringing Freedom.",
+        alt: "Children and community members gathered near a brick kiln",
       }],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Care & Freedom Foundation",
+      title: "Bricks Kiln Freedom Ministry",
       description: "Restoring Dignity. Creating Opportunity. Bringing Freedom.",
       images: [socialImage],
     },

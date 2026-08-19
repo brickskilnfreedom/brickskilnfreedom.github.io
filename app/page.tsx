@@ -6,13 +6,13 @@ import { SocialHighlightsSection } from "@/components/SocialHighlightsSection";
 
 export const metadata: Metadata = {
   title: "Restoring Dignity. Creating Opportunity. Bringing Freedom.",
-  description: "Care & Freedom Foundation supports vulnerable families through education, healthcare, clean water, livelihood opportunities, and compassionate humanitarian care.",
+  description: "Bricks Kiln Freedom Ministry supports vulnerable families through education, healthcare, clean water, livelihood opportunities, and compassionate humanitarian care.",
 };
 
 export default function Home() {
   return <>
     <section className="home-hero">
-      <div className="hero-image"><img src={images.hero} alt="Children sharing a hopeful moment in their community" /></div>
+      <div className="hero-image"><img src={images.hero} alt="Children and community members gathered near a brick kiln" /></div>
       <div className="hero-overlay" />
       <div className="container hero-content">
         <p className="eyebrow eyebrow-light">Care. Dignity. Hope. Freedom.</p>
@@ -27,7 +27,7 @@ export default function Home() {
 
     <section className="section intro-section"><div className="container intro-grid">
       <div><SectionHeading eyebrow="Why we exist" title="Care that goes beyond immediate relief" /><p className="lead-copy">Lasting change grows when compassionate support is paired with real opportunities to build a more independent future.</p><p>From helping children access education to walking alongside families affected by exploitation, our work is intended to meet urgent needs while strengthening health, skills, livelihoods, and freedom.</p><Link className="button button-outline" href="/about">Learn About Our Mission</Link></div>
-      <div className="editorial-media"><img src={images.community} alt="Community volunteers and families spending time together" loading="lazy" /><span className="media-note">Care today<br /><b>Opportunity tomorrow</b></span></div>
+      <div className="editorial-media"><img src={images.community} alt="A community visit among rows of drying bricks" loading="lazy" /><span className="media-note">Care today<br /><b>Opportunity tomorrow</b></span></div>
     </div></section>
 
     <section className="section programs-section"><div className="container">
@@ -48,7 +48,7 @@ export default function Home() {
 
     <section className="section pathways-section"><div className="container"><SectionHeading eyebrow="Opportunity in practice" title="Skills that create independence" align="center" copy="Sewing and vocational programs aim to equip women and girls with practical skills that can grow into reliable, dignified income." /><div className="pathway-line">{["Learn","Practice","Receive equipment","Start earning"].map((step,i)=><div key={step}><span>{i+1}</span><h3>{step}</h3>{i<3 && <b aria-hidden="true">→</b>}</div>)}</div><div className="section-link"><Link className="button button-primary" href="/programs/women-empowerment">Support a sewing center</Link></div></div></section>
 
-    <section className="split-causes"><article><img src={images.water} alt="A child holding clean water" loading="lazy" /><div><p className="eyebrow eyebrow-light">Clean water</p><h2>Clean water changes everything</h2><p>Safer water protects health, supports education, and strengthens entire communities.</p><Link href="/programs/clean-water">Help provide clean water →</Link></div></article><article><img src={images.medical} alt="A doctor listening attentively to a patient" loading="lazy" /><div><p className="eyebrow eyebrow-light">Medical support</p><h2>Healthcare should not be out of reach</h2><p>Support is considered according to available resources, verified need, and individual circumstances.</p><Link href="/programs/medical-assistance">Support medical care →</Link></div></article></section>
+    <section className="split-causes"><article><img src={images.water} alt="A child beside a water channel at a brick kiln worksite" loading="lazy" /><div><p className="eyebrow eyebrow-light">Clean water</p><h2>Clean water changes everything</h2><p>Safer water protects health, supports education, and strengthens entire communities.</p><Link href="/programs/clean-water">Help provide clean water →</Link></div></article><article><img src={images.medical} alt="A community health awareness meeting" loading="lazy" /><div><p className="eyebrow eyebrow-light">Medical support</p><h2>Healthcare should not be out of reach</h2><p>Support is considered according to available resources, verified need, and individual circumstances.</p><Link href="/programs/medical-assistance">Support medical care →</Link></div></article></section>
 
     <section className="section impact-preview"><div className="container"><SectionHeading eyebrow="Evidence with integrity" title="Impact should be verified, not invented" copy="Until approved evidence is available, the public website explains its reporting standard instead of displaying fabricated totals." /><div className="impact-grid reporting-grid">{[["01","Evidence","Keep supporting records for every result."],["02","Privacy","Report progress without exposing people to harm."],["03","Context","Publish definitions, periods, and limitations beside each figure."]].map(([n,title,copy])=><div key={title}><strong>{n}</strong><p>{title}</p><small>{copy}</small></div>)}</div><div className="section-link"><Link className="button button-outline" href="/impact">View our impact approach</Link></div></div></section>
 

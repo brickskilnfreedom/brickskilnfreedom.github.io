@@ -37,8 +37,8 @@ jobs:
         run: npm run build:pages
         env:
           GITHUB_PAGES: "true"
-          NEXT_PUBLIC_BASE_PATH: /careandfreedom
-          NEXT_PUBLIC_SITE_URL: https://basharatleogill.github.io/careandfreedom
+          NEXT_PUBLIC_BASE_PATH: ""
+          NEXT_PUBLIC_SITE_URL: https://brickskilnfreedom.github.io
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
